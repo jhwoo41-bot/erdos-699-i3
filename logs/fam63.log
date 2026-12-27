@@ -1,0 +1,63 @@
+a= 2 mmax=        10 family members=        1  cumulative=         1  W-cand=0 cex=0  t=00:00:00.0243727
+a= 3 mmax=        14 family members=        2  cumulative=         3  W-cand=0 cex=0  t=00:00:00.0274025
+a= 4 mmax=        20 family members=        2  cumulative=         5  W-cand=0 cex=0  t=00:00:00.0282793
+a= 5 mmax=        28 family members=        2  cumulative=         7  W-cand=0 cex=0  t=00:00:00.0287636
+a= 6 mmax=        40 family members=        4  cumulative=        11  W-cand=0 cex=0  t=00:00:00.0289864
+a= 7 mmax=        56 family members=        5  cumulative=        16  W-cand=0 cex=0  t=00:00:00.0291573
+a= 8 mmax=        80 family members=        8  cumulative=        24  W-cand=0 cex=0  t=00:00:00.0297129
+a= 9 mmax=       113 family members=       12  cumulative=        36  W-cand=0 cex=0  t=00:00:00.0315548
+a=10 mmax=       160 family members=       16  cumulative=        52  W-cand=0 cex=0  t=00:00:00.0319122
+a=11 mmax=       226 family members=       21  cumulative=        73  W-cand=0 cex=0  t=00:00:00.0322582
+a=12 mmax=       320 family members=       31  cumulative=       104  W-cand=0 cex=0  t=00:00:00.0327881
+a=13 mmax=       452 family members=       45  cumulative=       149  W-cand=0 cex=0  t=00:00:00.0335163
+a=14 mmax=       640 family members=       63  cumulative=       212  W-cand=0 cex=0  t=00:00:00.0344950
+a=15 mmax=       905 family members=       90  cumulative=       302  W-cand=0 cex=0  t=00:00:00.0357650
+a=16 mmax=      1280 family members=      127  cumulative=       429  W-cand=0 cex=0  t=00:00:00.0374362
+a=17 mmax=      1810 family members=      181  cumulative=       610  W-cand=0 cex=0  t=00:00:00.0394128
+a=18 mmax=      2560 family members=      253  cumulative=       863  W-cand=0 cex=0  t=00:00:00.0435788
+a=19 mmax=      3620 family members=      358  cumulative=      1221  W-cand=0 cex=0  t=00:00:00.0470555
+a=20 mmax=      5120 family members=      507  cumulative=      1728  W-cand=0 cex=0  t=00:00:00.0514373
+a=21 mmax=      7240 family members=      717  cumulative=      2445  W-cand=0 cex=0  t=00:00:00.0578964
+a=22 mmax=     10240 family members=     1015  cumulative=      3460  W-cand=0 cex=0  t=00:00:00.0668152
+a=23 mmax=     14481 family members=     1433  cumulative=      4893  W-cand=0 cex=0  t=00:00:00.0800305
+a=24 mmax=     20480 family members=     2028  cumulative=      6921  W-cand=0 cex=0  t=00:00:00.0971174
+a=25 mmax=     28963 family members=     2868  cumulative=      9789  W-cand=0 cex=0  t=00:00:00.1237382
+a=26 mmax=     40960 family members=     4058  cumulative=     13847  W-cand=0 cex=0  t=00:00:00.1638422
+a=27 mmax=     57926 family members=     5736  cumulative=     19583  W-cand=0 cex=0  t=00:00:00.2258415
+a=28 mmax=     81920 family members=     8115  cumulative=     27698  W-cand=0 cex=0  t=00:00:00.2415182
+a=29 mmax=    115852 family members=    11476  cumulative=     39174  W-cand=0 cex=0  t=00:00:00.2654459
+a=30 mmax=    163840 family members=    16228  cumulative=     55402  W-cand=0 cex=0  t=00:00:00.2863524
+a=31 mmax=    231704 family members=    22950  cumulative=     78352  W-cand=0 cex=0  t=00:00:00.3144416
+a=32 mmax=    327680 family members=    32455  cumulative=    110807  W-cand=0 cex=0  t=00:00:00.3465050
+a=33 mmax=    463409 family members=    45901  cumulative=    156708  W-cand=0 cex=0  t=00:00:00.3935750
+a=34 mmax=    655360 family members=    64912  cumulative=    221620  W-cand=0 cex=0  t=00:00:00.4649107
+a=35 mmax=    926819 family members=    91801  cumulative=    313421  W-cand=0 cex=0  t=00:00:00.5817346
+a=36 mmax=   1310720 family members=   129825  cumulative=    443246  W-cand=0 cex=0  t=00:00:00.7517436
+a=37 mmax=   1853638 family members=   183600  cumulative=    626846  W-cand=0 cex=0  t=00:00:01.0074751
+a=38 mmax=   2621440 family members=   259652  cumulative=    886498  W-cand=0 cex=0  t=00:00:01.4015798
+a=39 mmax=   3707276 family members=   367204  cumulative=   1253702  W-cand=0 cex=0  t=00:00:01.9937192
+a=40 mmax=   5242880 family members=   519304  cumulative=   1773006  W-cand=0 cex=0  t=00:00:02.9360932
+a=41 mmax=   7414552 family members=   734405  cumulative=   2507411  W-cand=0 cex=0  t=00:00:04.5501004
+a=42 mmax=   4194303 family members=   973476  cumulative=   3480887  W-cand=0 cex=0  t=00:00:06.9683848
+a=43 mmax=   2097151 family members=   915897  cumulative=   4396784  W-cand=0 cex=0  t=00:00:09.4795627
+a=44 mmax=   1048575 family members=   524288  cumulative=   4921072  W-cand=0 cex=0  t=00:00:10.9518794
+a=45 mmax=    524287 family members=   262144  cumulative=   5183216  W-cand=0 cex=0  t=00:00:11.7100414
+a=46 mmax=    262143 family members=   131072  cumulative=   5314288  W-cand=0 cex=0  t=00:00:12.0726186
+a=47 mmax=    131071 family members=    65536  cumulative=   5379824  W-cand=0 cex=0  t=00:00:12.2583998
+a=48 mmax=     65535 family members=    32768  cumulative=   5412592  W-cand=0 cex=0  t=00:00:12.3576917
+a=49 mmax=     32767 family members=    16384  cumulative=   5428976  W-cand=0 cex=0  t=00:00:12.4050523
+a=50 mmax=     16383 family members=     8192  cumulative=   5437168  W-cand=0 cex=0  t=00:00:12.4281926
+a=51 mmax=      8191 family members=     4096  cumulative=   5441264  W-cand=0 cex=0  t=00:00:12.4461422
+a=52 mmax=      4095 family members=     2048  cumulative=   5443312  W-cand=0 cex=0  t=00:00:12.4585235
+a=53 mmax=      2047 family members=     1024  cumulative=   5444336  W-cand=0 cex=0  t=00:00:12.4622400
+a=54 mmax=      1023 family members=      512  cumulative=   5444848  W-cand=0 cex=0  t=00:00:12.4657969
+a=55 mmax=       511 family members=      256  cumulative=   5445104  W-cand=0 cex=0  t=00:00:12.4680252
+a=56 mmax=       255 family members=      128  cumulative=   5445232  W-cand=0 cex=0  t=00:00:12.4696619
+a=57 mmax=       127 family members=       64  cumulative=   5445296  W-cand=0 cex=0  t=00:00:12.4706233
+a=58 mmax=        63 family members=       32  cumulative=   5445328  W-cand=0 cex=0  t=00:00:12.4713058
+a=59 mmax=        31 family members=       16  cumulative=   5445344  W-cand=0 cex=0  t=00:00:12.4715534
+a=60 mmax=        15 family members=        8  cumulative=   5445352  W-cand=0 cex=0  t=00:00:12.4717764
+a=61 mmax=         7 family members=        4  cumulative=   5445356  W-cand=0 cex=0  t=00:00:12.4719720
+a=62 mmax=         3 family members=        2  cumulative=   5445358  W-cand=0 cex=0  t=00:00:12.4724068
+a=63 mmax=         1 family members=        1  cumulative=   5445359  W-cand=0 cex=0  t=00:00:12.4728539
+DONE fam AMAX=63: tested (a,m)=16851723, family members=5445359, W-candidates=0, exact counterexamples=0, 00:00:12.4728944
